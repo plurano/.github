@@ -16,6 +16,8 @@
 
   *Shared libraries and frameworks, written once and used by every project in the family*
 
+  **Community:** [Discord](https://discord.gg/xrNmh56vb7)
+
 </div>
 
 Plurano holds the shared libraries and frameworks of one family of projects.
