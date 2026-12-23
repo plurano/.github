@@ -12,59 +12,52 @@
   [![GitHub Sponsors](https://img.shields.io/badge/Sponsor-GitHub-8b5cf6?style=for-the-badge&logo=githubsponsors&logoColor=white&labelColor=111a35)](https://github.com/sponsors/lusoris)
   [![Ko-fi](https://img.shields.io/badge/Support-Ko--fi-8b5cf6?style=for-the-badge&logo=kofi&logoColor=white&labelColor=111a35)](https://ko-fi.com/lusoris)
 
-  **Many components, one craft**
-
-  *Shared libraries and frameworks, written once and used by every project in the family*
-
-  **Community:** [Discord](https://discord.gg/xrNmh56vb7)
+  [Community Discord](https://discord.gg/xrNmh56vb7)
 
 </div>
 
-Plurano holds the shared libraries and frameworks of one family of projects.
-Each is written once and used by every project that needs it. The products built
-on them live at [Tekmora](https://github.com/tekmora).
+# Plurano
 
-## Name
+## Build an application
 
-Plurano is from Latin *plures*, many, as in "out of many, one". Said plu-RAH-no.
+| Task | Start with |
+| --- | --- |
+| Assemble a Go service from optional modules | [golusoris](https://github.com/plurano/golusoris) |
+| Call media, metadata or download APIs from Go | [goenvoy](https://github.com/plurano/goenvoy) |
+| Build a SvelteKit application | [sveltesentio](https://github.com/plurano/sveltesentio) |
 
-Each library carries a Latin or Greek name for a craftsman's tool or an idea of
-its work; the table below gives each name's meaning and pronunciation. Tekmora,
-the home of the products, is from Greek *tekmerion*, decisive proof, said
-tek-MOH-ra.
+## Reuse a library
 
-## Libraries
+| Project | What it provides |
+| --- | --- |
+| [amussis](https://github.com/plurano/amussis) | Shared Rust crates and a Go binding |
+| [tornus](https://github.com/plurano/tornus) | Rust checks for STEP paths, mesh sizes and solver inputs |
+| [saeptum](https://github.com/plurano/saeptum) | Sandboxed job execution in Rust with a Go binding |
+| [cistula](https://github.com/plurano/cistula) | Shared Python helpers |
 
-| Library | What it is | Name |
-| :--- | :--- | :--- |
-| [amussis](https://github.com/plurano/amussis) | Shared Rust crates of the family, with a Go binding | Latin *amussis*, the mason's levelling board; ah-MOOS-sis |
-| [tornus](https://github.com/plurano/tornus) | Geometric modelling kernel for CAD, in Rust | Latin *tornus*, a lathe; TOR-noos |
-| [saeptum](https://github.com/plurano/saeptum) | Bounded job sandbox library in Rust (microVM and Wasm capsules, Linux sandboxed runner), with a Go binding | Latin *saeptum*, an enclosure; SYEP-tum |
-| [cistula](https://github.com/plurano/cistula) | Shared Python helpers of the family | Latin *cistula*, a small chest for tools; KIS-tu-la |
-| [horistes](https://github.com/plurano/horistes) | Reusable CI workflows and templates of the family | Greek *horistes*, the boundary commissioner; ho-RIS-tees |
-| [peritia](https://github.com/plurano/peritia) | One library of expert agent skills, adapted from upstream with pin, licence and credit per skill | Latin *peritia*, expertise; PEH-ree-tee-ah |
+## Set up a repository
 
-Each repository lists its releases on its own releases page.
+- Start a C or C++ project with the [native GPU template](https://github.com/plurano/template-native-gpu).
+- Use [horistes](https://github.com/plurano/horistes) for shared CI workflows and templates.
+- Browse [peritia](https://github.com/plurano/peritia) for agent skills with upstream attribution and licence details.
 
-## At a glance
+<details>
+<summary>Names and pronunciation</summary>
 
-```mermaid
-%%{init: {'theme': 'base', 'themeVariables': {'fontFamily': 'ui-sans-serif, Segoe UI, Helvetica, Arial, sans-serif', 'fontSize': '15px', 'primaryColor': '#111a35', 'primaryTextColor': '#e2e8f0', 'primaryBorderColor': '#3b82f6', 'lineColor': '#3b82f6', 'edgeLabelBackground': '#111a35', 'tertiaryColor': '#0b1020'}}}%%
-flowchart TD
-  products["Tekmora products"]:::input
-  subgraph libraries["Plurano libraries"]
-    rust["Rust<br/>amussis · tornus · saeptum"]:::step
-    python["Python<br/>cistula"]:::step
-    skills["Agent skills<br/>peritia"]:::step
-  end
-  ci["horistes<br/>reusable CI workflows"]:::decide
-  products -->|build on| libraries
-  ci -->|CI for| libraries
-  style libraries fill:#0b1020,stroke:#3b82f6,color:#e2e8f0
-  classDef input fill:#0b1020,stroke:#06b6d4,stroke-width:2px,color:#e2e8f0
-  classDef step fill:#111a35,stroke:#3b82f6,stroke-width:2px,color:#e2e8f0
-  classDef decide fill:#111a35,stroke:#8b5cf6,stroke-width:2px,color:#e2e8f0
-```
+Plurano comes from Latin *plures*, many, and is pronounced plu-RAH-no.
+Related projects live at [Tekmora](https://github.com/tekmora), from Greek
+*tekmerion*, decisive proof, pronounced tek-MOH-ra.
+
+| Project | Origin and pronunciation |
+| --- | --- |
+| [amussis](https://github.com/plurano/amussis) | Latin *amussis*, the mason's levelling board, ah-MOOS-sis |
+| [tornus](https://github.com/plurano/tornus) | Latin *tornus*, a lathe, TOR-noos |
+| [saeptum](https://github.com/plurano/saeptum) | Latin *saeptum*, an enclosure, SYEP-tum |
+| [cistula](https://github.com/plurano/cistula) | Latin *cistula*, a small chest for tools, KIS-tu-la |
+| [horistes](https://github.com/plurano/horistes) | Greek *horistes*, the boundary commissioner, ho-RIS-tees |
+| [peritia](https://github.com/plurano/peritia) | Latin *peritia*, expertise, PEH-ree-tee-ah |
+
+</details>
 
 ## Contribute
 
