@@ -16,9 +16,10 @@ Plurano provides shared libraries, frameworks and repository templates for the [
 
 </div>
 
-**Status:** `golusoris`, `goenvoy`, `sveltesentio`, `amussis` and `cistula`
-have releases today; the other repositories are in development without a
-release yet, and the Go binding for `saeptum` is only planned.
+**Status:** `golusoris`, `goenvoy`, `sveltesentio`, `amussis`, `cistula`,
+`peritia` and `template-native-gpu` have releases today; the other
+repositories are in development without a release yet, and the Go binding for
+`saeptum` is only planned.
 
 ## Start here
 
@@ -39,8 +40,8 @@ release yet, and the Go binding for `saeptum` is only planned.
 | [tornus](https://github.com/plurano/tornus) | Rust checks for CAD inputs | in development |
 | [pertica](https://github.com/plurano/pertica) | Go library that recomputes only the changed part of a dependency graph | in development |
 | [horistes](https://github.com/plurano/horistes) | Shared CI workflows and templates | in development |
-| [peritia](https://github.com/plurano/peritia) | Agent skills with upstream attribution and licence details | in development |
-| [template-native-gpu](https://github.com/plurano/template-native-gpu) | Template to start a C or C++ project | in development |
+| [peritia](https://github.com/plurano/peritia) | Agent skills with upstream attribution and licence details | released |
+| [template-native-gpu](https://github.com/plurano/template-native-gpu) | Template to start a C or C++ project | released |
 | [design-system](https://github.com/plurano/design-system) | Design tokens and documentation theme (working name) | in development |
 
 ```mermaid
@@ -55,7 +56,7 @@ flowchart LR
   end
   tmpl["template-native-gpu<br/>project template"]:::step
   cpp["C or C++ project"]:::input
-  tooling["peritia · design-system"]:::step
+  tooling["peritia<br/>agent skills"]:::step
   ci["horistes<br/>CI workflows"]:::decide
   apps -->|use| libraries
   tmpl -->|starts| cpp
@@ -105,11 +106,12 @@ sponsorship buys no support or priority.
 
 ## Licence
 
-Plurano repositories, this profile and the shared community files carry the
-European Union Public Licence 1.2
-([EUPL-1.2](https://github.com/plurano/.github/blob/main/LICENSE)). Any part
-from upstream or bundled in a shipped file keeps its own licence, named in that
-repository's licence section.
+This profile, the shared community files and most Plurano repositories carry
+the European Union Public Licence 1.2
+([EUPL-1.2](https://github.com/plurano/.github/blob/main/LICENSE)). `goenvoy`
+carries the [MIT License](https://github.com/plurano/goenvoy/blob/main/LICENSE).
+The licence files of each repository are decisive, and any part from upstream
+or bundled in a shipped file keeps its own licence.
 
 [![HISS-21](https://img.shields.io/badge/Standards-HISS--21-06b6d4?style=for-the-badge&logo=nasa&labelColor=111a35)](https://github.com/plurano/.github/blob/main/AGENTS.md)
 [![GitHub Sponsors](https://img.shields.io/badge/Sponsor-GitHub-8b5cf6?style=for-the-badge&logo=githubsponsors&logoColor=white&labelColor=111a35)](https://github.com/sponsors/lusoris)
