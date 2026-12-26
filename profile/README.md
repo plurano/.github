@@ -1,26 +1,20 @@
 <!-- markdownlint-disable MD013 MD033 MD036 MD041 -->
 <div align="center">
 
-  <img src="plurano-readme-banner.svg" alt="Plurano: shared libraries and frameworks of one family" height="120" />
+  <picture>
+    <source media="(max-width: 540px)" srcset="plurano-phone.png">
+    <img src="plurano-wide.png" alt="Plurano: shared libraries and frameworks of one family" width="100%">
+  </picture>
 
-  <!-- badge block: one group, fixed order -->
-  <!-- 4 standards -->
-  [![HISS-21](https://img.shields.io/badge/Standards-HISS--21-06b6d4?style=for-the-badge&logo=nasa&labelColor=111a35)](https://github.com/plurano/.github/blob/main/AGENTS.md)
-  <!-- 5 licence -->
-  [![Licence](https://img.shields.io/badge/Licence-EUPL--1.2-3b82f6?style=for-the-badge&labelColor=111a35)](https://github.com/plurano/.github/blob/main/LICENSE)
-  <!-- 6 support -->
-  [![GitHub Sponsors](https://img.shields.io/badge/Sponsor-GitHub-8b5cf6?style=for-the-badge&logo=githubsponsors&logoColor=white&labelColor=111a35)](https://github.com/sponsors/lusoris)
-  [![Ko-fi](https://img.shields.io/badge/Support-Ko--fi-8b5cf6?style=for-the-badge&logo=kofi&logoColor=white&labelColor=111a35)](https://ko-fi.com/lusoris)
+Plurano provides shared libraries, frameworks and repository templates for the [Tekmora](https://github.com/tekmora) and [Vidiko](https://github.com/vidiko) projects and other developers.
 
-  **Shared libraries, frameworks and templates of the project family**
+[![Amussis release](https://img.shields.io/github/v/release/plurano/amussis?sort=semver&filter=v*&label=Amussis)](https://github.com/plurano/amussis/releases)
+[![Amussis checks](https://github.com/plurano/amussis/actions/workflows/ci.yml/badge.svg)](https://github.com/plurano/amussis/actions/workflows/ci.yml)
+[![Licence](https://img.shields.io/badge/Licence-EUPL--1.2-3b82f6?style=for-the-badge&labelColor=111a35)](https://github.com/plurano/.github/blob/main/LICENSE)
 
   [Start here](#start-here) · [Projects](#projects) · [Tekmora](https://github.com/tekmora) · [Vidiko](https://github.com/vidiko) · [Community Discord](https://discord.gg/xrNmh56vb7)
 
 </div>
-
-Plurano provides shared libraries, frameworks and repository templates for the
-[Tekmora](https://github.com/tekmora) and [Vidiko](https://github.com/vidiko)
-projects, and for any other project that wants them.
 
 **Status:** `golusoris`, `goenvoy`, `sveltesentio`, `amussis` and `cistula`
 have releases today; the other repositories are in development without a
@@ -116,3 +110,7 @@ European Union Public Licence 1.2
 ([EUPL-1.2](https://github.com/plurano/.github/blob/main/LICENSE)). Any part
 from upstream or bundled in a shipped file keeps its own licence, named in that
 repository's licence section.
+
+[![HISS-21](https://img.shields.io/badge/Standards-HISS--21-06b6d4?style=for-the-badge&logo=nasa&labelColor=111a35)](https://github.com/plurano/.github/blob/main/AGENTS.md)
+[![GitHub Sponsors](https://img.shields.io/badge/Sponsor-GitHub-8b5cf6?style=for-the-badge&logo=githubsponsors&logoColor=white&labelColor=111a35)](https://github.com/sponsors/lusoris)
+[![Ko-fi](https://img.shields.io/badge/Support-Ko--fi-8b5cf6?style=for-the-badge&logo=kofi&logoColor=white&labelColor=111a35)](https://ko-fi.com/lusoris)
