@@ -36,34 +36,24 @@ repositories are in development without a release yet, and the Go binding for
 | [sveltesentio](https://github.com/plurano/sveltesentio) | SvelteKit packages on npm | released |
 | [amussis](https://github.com/plurano/amussis) | Rust crates with a Go binding; decision engine ([docs](https://plurano.github.io/amussis/)) | released |
 | [cistula](https://github.com/plurano/cistula) | Shared Python helpers ([docs](https://plurano.github.io/cistula/)) | released |
-| [saeptum](https://github.com/plurano/saeptum) | Rust library that runs a job in a bounded sandbox; Go binding planned | in development |
+| [saeptum](https://github.com/plurano/saeptum) | Rust library for job sandboxes with fixed bounds, at an early stage; Go binding planned | in development |
 | [tornus](https://github.com/plurano/tornus) | Rust checks for CAD inputs | in development |
 | [pertica](https://github.com/plurano/pertica) | Go library that recomputes only the changed part of a dependency graph | in development |
 | [horistes](https://github.com/plurano/horistes) | Shared CI workflows and templates | in development |
 | [peritia](https://github.com/plurano/peritia) | Agent skills with upstream attribution and licence details | released |
 | [template-native-gpu](https://github.com/plurano/template-native-gpu) | Template to start a C or C++ project | released |
-| [design-system](https://github.com/plurano/design-system) | Design tokens and documentation theme (working name) | in development |
+| [design-system](https://github.com/plurano/design-system) | Shared colours, typefaces and picture sizes; working name ([docs](https://plurano.github.io/design-system/)) | in development |
 
 ```mermaid
 %%{init: {'theme': 'base', 'themeVariables': {'fontFamily': 'ui-sans-serif, Segoe UI, Helvetica, Arial, sans-serif', 'fontSize': '15px', 'primaryColor': '#111a35', 'primaryTextColor': '#e2e8f0', 'primaryBorderColor': '#3b82f6', 'lineColor': '#3b82f6', 'edgeLabelBackground': '#111a35', 'tertiaryColor': '#0b1020'}}}%%
-flowchart LR
-  apps["Applications<br/>Tekmora, Vidiko, others"]:::input
-  subgraph libraries["Libraries"]
-    other_libs["golusoris · goenvoy · pertica<br/>sveltesentio · cistula<br/>saeptum · tornus"]:::step
-    amussis_rs["amussis<br/>Rust crates"]:::step
-    amussis_go["amussis<br/>Go binding"]:::step
-    amussis_rs --> amussis_go
-  end
-  tmpl["template-native-gpu<br/>project template"]:::step
-  cpp["C or C++ project"]:::input
-  tooling["peritia<br/>agent skills"]:::step
+flowchart TD
   ci["horistes<br/>CI workflows"]:::decide
-  apps -->|use| libraries
-  tmpl -->|starts| cpp
+  libraries["Libraries<br/>golusoris · goenvoy<br/>sveltesentio · cistula<br/>pertica · saeptum · tornus<br/>amussis (Rust and Go)"]:::step
+  starters["template-native-gpu<br/>project template<br/>peritia<br/>agent skills"]:::step
+  apps["Applications<br/>Tekmora, Vidiko, others"]:::input
   ci -->|CI workflows| libraries
-  ci -->|CI workflows| tmpl
-  ci -->|CI workflows| tooling
-  style libraries fill:#0b1020,stroke:#3b82f6,color:#e2e8f0
+  ci -->|CI workflows| starters
+  libraries -->|used by| apps
   classDef input fill:#0b1020,stroke:#06b6d4,stroke-width:2px,color:#e2e8f0
   classDef step fill:#111a35,stroke:#3b82f6,stroke-width:2px,color:#e2e8f0
   classDef decide fill:#111a35,stroke:#8b5cf6,stroke-width:2px,color:#e2e8f0
@@ -72,7 +62,7 @@ flowchart LR
 <details>
 <summary>Names and pronunciation</summary>
 
-Plurano comes from Latin *plures* (many, plu-RAH-no).
+Plurano (plu-RAH-no) comes from Latin *plures*, many.
 
 | Project | Origin and pronunciation |
 | --- | --- |
