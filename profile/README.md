@@ -29,20 +29,41 @@ repositories are in development without a release yet, and the Go binding for
 
 ## Projects
 
-| Project | What it does | State |
-| --- | --- | --- |
-| [golusoris](https://github.com/plurano/golusoris) | Go framework of optional modules ([docs](https://plurano.github.io/golusoris/)) | released |
-| [goenvoy](https://github.com/plurano/goenvoy) | Go clients for media, metadata and download APIs ([docs](https://plurano.github.io/goenvoy/)) | released |
-| [sveltesentio](https://github.com/plurano/sveltesentio) | SvelteKit packages on npm | released |
-| [amussis](https://github.com/plurano/amussis) | Rust crates with a Go binding; decision engine ([docs](https://plurano.github.io/amussis/)) | released |
-| [cistula](https://github.com/plurano/cistula) | Shared Python helpers ([docs](https://plurano.github.io/cistula/)) | released |
-| [saeptum](https://github.com/plurano/saeptum) | Rust library for job sandboxes with fixed bounds, at an early stage; Go binding planned | in development |
-| [tornus](https://github.com/plurano/tornus) | Rust checks for CAD inputs | in development |
-| [pertica](https://github.com/plurano/pertica) | Go library that recomputes only the changed part of a dependency graph | in development |
-| [horistes](https://github.com/plurano/horistes) | Shared CI workflows and templates | in development |
-| [peritia](https://github.com/plurano/peritia) | Agent skills with upstream attribution and licence details | released |
-| [template-native-gpu](https://github.com/plurano/template-native-gpu) | Template to start a C or C++ project | released |
-| [design-system](https://github.com/plurano/design-system) | Shared colours, typefaces and picture sizes; working name ([docs](https://plurano.github.io/design-system/)) | in development |
+- [**golusoris**](https://github.com/plurano/golusoris) ([docs](https://plurano.github.io/golusoris/)) · *released*<br>
+  Go framework of optional modules.
+
+- [**goenvoy**](https://github.com/plurano/goenvoy) ([docs](https://plurano.github.io/goenvoy/)) · *released*<br>
+  Go clients for media, metadata and download APIs.
+
+- [**sveltesentio**](https://github.com/plurano/sveltesentio) ([docs](https://plurano.github.io/sveltesentio/)) · *released*<br>
+  SvelteKit packages on npm.
+
+- [**amussis**](https://github.com/plurano/amussis) ([docs](https://plurano.github.io/amussis/)) · *released*<br>
+  Rust crates with a Go binding; decision engine.
+
+- [**cistula**](https://github.com/plurano/cistula) ([docs](https://plurano.github.io/cistula/)) · *released*<br>
+  Shared Python helpers.
+
+- [**saeptum**](https://github.com/plurano/saeptum) ([docs](https://plurano.github.io/saeptum/)) · *in development*<br>
+  Rust library for job sandboxes with fixed bounds, at an early stage; Go binding planned.
+
+- [**tornus**](https://github.com/plurano/tornus) ([docs](https://plurano.github.io/tornus/)) · *in development*<br>
+  Rust checks for CAD inputs.
+
+- [**pertica**](https://github.com/plurano/pertica) ([docs](https://plurano.github.io/pertica/)) · *in development*<br>
+  Go library that recomputes only the changed part of a dependency graph.
+
+- [**horistes**](https://github.com/plurano/horistes) ([docs](https://plurano.github.io/horistes/)) · *in development*<br>
+  Shared CI workflows and templates.
+
+- [**peritia**](https://github.com/plurano/peritia) ([docs](https://plurano.github.io/peritia/)) · *released*<br>
+  Agent skills with upstream attribution and licence details.
+
+- [**template-native-gpu**](https://github.com/plurano/template-native-gpu) ([docs](https://plurano.github.io/template-native-gpu/)) · *released*<br>
+  Template to start a C or C++ project.
+
+- [**lineamentum**](https://github.com/plurano/lineamentum) ([docs](https://plurano.github.io/lineamentum/)) · *in development*<br>
+  Shared colours, typefaces and picture sizes.
 
 ```mermaid
 %%{init: {'theme': 'base', 'themeVariables': {'fontFamily': 'ui-sans-serif, Segoe UI, Helvetica, Arial, sans-serif', 'fontSize': '15px', 'primaryColor': '#111a35', 'primaryTextColor': '#e2e8f0', 'primaryBorderColor': '#3b82f6', 'lineColor': '#3b82f6', 'edgeLabelBackground': '#111a35', 'tertiaryColor': '#0b1020'}}}%%
@@ -73,6 +94,7 @@ Plurano (plu-RAH-no) comes from Latin *plures*, many.
 | [pertica](https://github.com/plurano/pertica) | Latin *pertica*, the measuring rod of the Roman land surveyors, PER-ti-ka |
 | [horistes](https://github.com/plurano/horistes) | Greek *horistes*, the boundary commissioner, ho-RIS-tees |
 | [peritia](https://github.com/plurano/peritia) | Latin *peritia*, expertise, PEH-ree-tee-ah |
+| [lineamentum](https://github.com/plurano/lineamentum) | Latin *lineamentum*, an outline, lin-ee-ah-MEN-tum |
 
 </details>
 
