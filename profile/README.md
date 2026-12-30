@@ -85,16 +85,14 @@ flowchart TD
 
 Plurano (plu-RAH-no) comes from Latin *plures*, many.
 
-| Project | Origin and pronunciation |
-| --- | --- |
-| [amussis](https://github.com/plurano/amussis) | Latin *amussis*, the mason's levelling board, ah-MOOS-sis |
-| [tornus](https://github.com/plurano/tornus) | Latin *tornus*, a lathe, TOR-noos |
-| [saeptum](https://github.com/plurano/saeptum) | Latin *saeptum*, an enclosure, SYEP-tum |
-| [cistula](https://github.com/plurano/cistula) | Latin *cistula*, a small chest for tools, KIS-tu-la |
-| [pertica](https://github.com/plurano/pertica) | Latin *pertica*, the measuring rod of the Roman land surveyors, PER-ti-ka |
-| [horistes](https://github.com/plurano/horistes) | Greek *horistes*, the boundary commissioner, ho-RIS-tees |
-| [peritia](https://github.com/plurano/peritia) | Latin *peritia*, expertise, PEH-ree-tee-ah |
-| [lineamentum](https://github.com/plurano/lineamentum) | Latin *lineamentum*, an outline, lin-ee-ah-MEN-tum |
+- [amussis](https://github.com/plurano/amussis) — Latin *amussis*, the mason's levelling board, ah-MOOS-sis
+- [tornus](https://github.com/plurano/tornus) — Latin *tornus*, a lathe, TOR-noos
+- [saeptum](https://github.com/plurano/saeptum) — Latin *saeptum*, an enclosure, SYEP-tum
+- [cistula](https://github.com/plurano/cistula) — Latin *cistula*, a small chest for tools, KIS-tu-la
+- [pertica](https://github.com/plurano/pertica) — Latin *pertica*, the measuring rod of the Roman land surveyors, PER-ti-ka
+- [horistes](https://github.com/plurano/horistes) — Greek *horistes*, the boundary commissioner, ho-RIS-tees
+- [peritia](https://github.com/plurano/peritia) — Latin *peritia*, expertise, PEH-ree-tee-ah
+- [lineamentum](https://github.com/plurano/lineamentum) — Latin *lineamentum*, an outline, lin-ee-ah-MEN-tum
 
 </details>
 
